@@ -1,0 +1,23 @@
+# Local diagram authoring artifacts
+.archify/
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated data and streaming state
+/checkpoints/
+/quarantine/
+/reports/
+
+# macOS
+.DS_Store
